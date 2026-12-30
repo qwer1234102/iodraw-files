@@ -286,7 +286,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-138" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-58" target="w_XsOyifDjerKVQ64TVq-62">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="411" y="940" />
+              <mxPoint x="668" y="940" />
+            </Array>
+          </mxGeometry>
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-58" value="基于多组学整合的风味形成分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="71" y="890" width="680" height="40" as="geometry" />
@@ -296,6 +301,9 @@
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-61" value="非靶向代谢组学分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="327" y="960" width="169" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-139" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-62" target="w_XsOyifDjerKVQ64TVq-69">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-62" value="多组学整合分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="585" y="960" width="165" height="30" as="geometry" />
@@ -317,6 +325,9 @@
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-68" value="风味相关代谢物关联" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331" y="1110" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-69" target="w_XsOyifDjerKVQ64TVq-70">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-69" value="微生物 - 代谢物相关性网络" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="588" y="1030" width="160" height="30" as="geometry" />
