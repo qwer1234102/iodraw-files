@@ -338,6 +338,13 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-134" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="670.22" y="854" as="targetPoint" />
+            <mxPoint x="670" y="830" as="sourcePoint" />
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
