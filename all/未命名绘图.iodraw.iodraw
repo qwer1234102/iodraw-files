@@ -124,7 +124,7 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-58" value="基于多组学整合的风味形成分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="71" y="890" width="680" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-60" value="" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="w_XsOyifDjerKVQ64TVq-60" value="宏基因组学解" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="71" y="950" width="166" height="40" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-61" value="" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
@@ -158,7 +158,7 @@
           <mxGeometry x="588" y="1060" width="160" height="30" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-71" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="530" y="1050" width="160" height="30" as="geometry" />
+          <mxGeometry x="588" y="1110" width="160" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
