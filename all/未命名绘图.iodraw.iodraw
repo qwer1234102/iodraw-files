@@ -76,8 +76,8 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-29" value="序列质控与基因组组装" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="80" y="585" width="280" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-30" value="序列质控与基因组组装" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="650" y="600" width="150" height="40" as="geometry" />
+        <mxCell id="w_XsOyifDjerKVQ64TVq-31" value="序列质控与基因组组装" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="430" y="550" width="280" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
