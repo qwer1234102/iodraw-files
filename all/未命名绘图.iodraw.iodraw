@@ -333,8 +333,8 @@
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-133" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.525;entryY=0.083;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.538;exitY=0.987;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="668.8439999999998" y="828.0499999999997" as="targetPoint" />
-            <mxPoint x="670" y="800" as="sourcePoint" />
+            <mxPoint x="670.4439999999998" y="809.9999999999998" as="targetPoint" />
+            <mxPoint x="671.6" y="781.95" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
       </root>
