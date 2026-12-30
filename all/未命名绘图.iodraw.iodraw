@@ -339,7 +339,7 @@
           <mxGeometry x="331" y="1050" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-68" value="风味相关代谢物关联" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="331" y="1110" width="160" height="20" as="geometry" />
+          <mxGeometry x="331" y="1090" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-140" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-69" target="w_XsOyifDjerKVQ64TVq-70">
           <mxGeometry relative="1" as="geometry" />
