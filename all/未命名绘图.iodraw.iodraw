@@ -8,8 +8,8 @@
           <mxGeometry relative="1" as="geometry">
             <mxPoint x="220" y="170" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="320" y="70" />
-              <mxPoint x="320" y="150" />
+              <mxPoint x="410" y="120" />
+              <mxPoint x="270" y="120" />
             </Array>
           </mxGeometry>
         </mxCell>
