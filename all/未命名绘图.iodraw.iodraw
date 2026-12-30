@@ -25,7 +25,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="WIyWlLk6GJQsqaUBKTNV-7" value="样品处理与分离纯化" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" parent="WIyWlLk6GJQsqaUBKTNV-1" vertex="1">
-          <mxGeometry x="80" y="90" width="320" height="40" as="geometry" />
+          <mxGeometry x="80" y="100" width="320" height="30" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-87" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="WIyWlLk6GJQsqaUBKTNV-12" target="w_XsOyifDjerKVQ64TVq-5">
           <mxGeometry relative="1" as="geometry" />
@@ -354,7 +354,7 @@
           <mxGeometry x="588" y="1070" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-73" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="860" y="30" width="760" height="190" as="geometry" />
+          <mxGeometry x="50" y="10" width="760" height="190" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-74" value="" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;dashPattern=8 8;fillColor=none;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="860" y="290" width="760" height="175" as="geometry" />
