@@ -317,6 +317,9 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-63" value="群落结构动态演替分析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="76" y="1010" width="160" height="20" as="geometry" />
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-144" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-64" target="w_XsOyifDjerKVQ64TVq-65">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-64" value="功能基因与代谢通路注释" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="75.5" y="1050" width="160" height="20" as="geometry" />
         </mxCell>
@@ -324,7 +327,7 @@
           <mxGeometry x="75.5" y="1090" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-66" value="多元统计与差异代谢物筛选" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="331" y="1020" width="159" height="20" as="geometry" />
+          <mxGeometry x="329.5" y="1010" width="159" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-67" value="KEGG 代谢通路富集" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331" y="1060" width="160" height="20" as="geometry" />
