@@ -282,6 +282,9 @@
             </Array>
           </mxGeometry>
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-137" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-58" target="w_XsOyifDjerKVQ64TVq-61">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-58" value="基于多组学整合的风味形成分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="71" y="890" width="680" height="40" as="geometry" />
         </mxCell>
@@ -352,9 +355,6 @@
             <mxPoint x="670" y="830" as="sourcePoint" />
             <Array as="points" />
           </mxGeometry>
-        </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-136" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.467;entryY=-0.047;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-58" target="w_XsOyifDjerKVQ64TVq-61">
-          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
