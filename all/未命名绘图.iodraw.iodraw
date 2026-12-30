@@ -416,10 +416,10 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-159" value="基因组功能解析" style="text;whiteSpace=wrap;html=1;fontSize=15;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="795" y="470" width="20" height="100" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-160" value="品质风味评价" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="w_XsOyifDjerKVQ64TVq-160" value="品质风味评价" style="text;whiteSpace=wrap;html=1;fontSize=15;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="795" y="720" width="20" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-161" value="多组学机制阐明" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="w_XsOyifDjerKVQ64TVq-161" value="多组学分析" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="795" y="950" width="20" height="110" as="geometry" />
         </mxCell>
       </root>
