@@ -144,9 +144,6 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-20" value="脂肪酶活力测定" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="665" y="360" width="90" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-107" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-21" target="w_XsOyifDjerKVQ64TVq-23">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-21" value="戊糖片球菌 L1全基因组测序与生物信息学分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="80" y="410" width="680" height="40" as="geometry" />
         </mxCell>
