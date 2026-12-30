@@ -93,6 +93,9 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-9" value="&lt;font style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;生长产酸动力学&lt;/font&gt;&lt;br&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="80" y="290" width="200" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-99" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-11" target="w_XsOyifDjerKVQ64TVq-75">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-11" value="环境胁迫耐受能力" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="320" y="290" width="200" height="40" as="geometry" />
         </mxCell>
@@ -106,10 +109,10 @@
           <mxGeometry x="187.5" y="360" width="92.5" height="22" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-17" value="耐盐胁迫试验" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="320" y="350" width="90" height="30" as="geometry" />
+          <mxGeometry x="320" y="360" width="80" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-18" value="耐酸胁迫试验" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="430" y="350" width="90" height="30" as="geometry" />
+          <mxGeometry x="430" y="360" width="90" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-19" value="胞外蛋白酶活力测定" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="560" y="350" width="90" height="30" as="geometry" />
