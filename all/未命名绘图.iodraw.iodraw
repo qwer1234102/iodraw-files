@@ -196,6 +196,9 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-117" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-34" target="w_XsOyifDjerKVQ64TVq-39">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-118" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-34" target="w_XsOyifDjerKVQ64TVq-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-34" value="戊糖片球菌辅助发酵腐乳的品质与风味分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="74" y="640" width="680" height="40" as="geometry" />
         </mxCell>
@@ -203,7 +206,7 @@
           <mxGeometry x="74" y="710" width="166" height="30" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-39" value="&lt;font style=&quot;&quot;&gt;滋味特征评价&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="331" y="710" width="169" height="30" as="geometry" />
+          <mxGeometry x="329.5" y="710" width="169" height="30" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-40" value="&lt;font style=&quot;&quot;&gt;挥发性香气分析&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="588" y="710" width="162" height="30" as="geometry" />
