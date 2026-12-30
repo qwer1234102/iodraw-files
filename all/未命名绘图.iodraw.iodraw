@@ -399,7 +399,14 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-156" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.003;entryY=0.157;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-154" target="w_XsOyifDjerKVQ64TVq-73">
-          <mxGeometry relative="1" as="geometry" />
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="25" y="200" />
+              <mxPoint x="60" y="200" />
+              <mxPoint x="60" y="80" />
+              <mxPoint x="55" y="80" />
+            </Array>
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
