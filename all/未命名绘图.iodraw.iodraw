@@ -73,7 +73,7 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-24" value="菌株基因组 DNA 提取与文库构建" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="80" y="540" width="280" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-29" value="菌株基因组 DNA 提取与文库构建" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="w_XsOyifDjerKVQ64TVq-29" value="序列质控与基因组组装" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="80" y="585" width="280" height="30" as="geometry" />
         </mxCell>
       </root>
