@@ -100,8 +100,11 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-47" value="氨基酸态氮与可溶性肽测定" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="77" y="800" width="160" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-49" value="氨基酸态氮与可溶性肽测定" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="320" y="810" width="160" height="30" as="geometry" />
+        <mxCell id="w_XsOyifDjerKVQ64TVq-49" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="77" y="840" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-50" value="氨基酸态氮与可溶性肽测定" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="370" y="780" width="160" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
