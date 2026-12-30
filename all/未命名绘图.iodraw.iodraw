@@ -302,6 +302,9 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-60" value="宏基因组学分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="71" y="960" width="169" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-148" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-61" target="w_XsOyifDjerKVQ64TVq-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-61" value="非靶向代谢组学分析" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="327" y="960" width="169" height="30" as="geometry" />
         </mxCell>
@@ -325,6 +328,9 @@
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-65" value="核心功能酶挖掘" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="75.5" y="1090" width="160" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-149" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-66" target="w_XsOyifDjerKVQ64TVq-67">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-66" value="多元统计与差异代谢物筛选" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331.5" y="1010" width="159" height="20" as="geometry" />
