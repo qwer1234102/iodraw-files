@@ -321,7 +321,7 @@
           <mxGeometry x="75.5" y="1050" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-65" value="核心功能酶挖掘" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="74" y="1110" width="160" height="20" as="geometry" />
+          <mxGeometry x="75.5" y="1090" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-66" value="多元统计与差异代谢物筛选" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331" y="1020" width="159" height="20" as="geometry" />
