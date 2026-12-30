@@ -219,12 +219,13 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-40" value="&lt;font style=&quot;&quot;&gt;挥发性香气分析&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;glass=0;strokeWidth=1;shadow=0;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="588" y="710" width="162" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-125" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.514;exitY=1.036;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-46" target="w_XsOyifDjerKVQ64TVq-47">
+        <mxCell id="w_XsOyifDjerKVQ64TVq-125" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.514;exitY=1.036;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry relative="1" as="geometry">
+            <mxPoint x="158.78200000000004" y="790.7199999999998" as="sourcePoint" />
+            <mxPoint x="158.5" y="810" as="targetPoint" />
             <Array as="points">
-              <mxPoint x="180" y="791" />
-              <mxPoint x="180" y="800" />
               <mxPoint x="159" y="800" />
+              <mxPoint x="158" y="800" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -232,7 +233,7 @@
           <mxGeometry x="76" y="770" width="163" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-47" value="氨基酸态氮与可溶性肽测定" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="77" y="810" width="163" height="20" as="geometry" />
+          <mxGeometry x="78" y="810" width="163" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-49" value="TPA 全质构剖面分析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="77" y="850" width="163" height="20" as="geometry" />
