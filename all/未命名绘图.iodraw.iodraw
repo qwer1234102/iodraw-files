@@ -389,7 +389,10 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-154" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;腐乳中戊糖片球菌的筛选及其应用&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="10" y="120" width="30" height="680" as="geometry" />
+          <mxGeometry x="10" y="210" width="30" height="680" as="geometry" />
+        </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-155" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.643;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-154" target="w_XsOyifDjerKVQ64TVq-77">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
