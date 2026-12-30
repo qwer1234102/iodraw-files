@@ -309,13 +309,13 @@
           <mxGeometry x="585" y="960" width="165" height="30" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-63" value="群落结构动态演替分析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="74" y="1010" width="160" height="30" as="geometry" />
+          <mxGeometry x="74" y="1010" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-64" value="功能基因与代谢通路注释" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="74" y="1060" width="160" height="30" as="geometry" />
+          <mxGeometry x="74" y="1060" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-65" value="核心功能酶挖掘" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="74" y="1110" width="160" height="30" as="geometry" />
+          <mxGeometry x="74" y="1110" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-66" value="多元统计与差异代谢物筛选" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331" y="1020" width="159" height="20" as="geometry" />
