@@ -244,6 +244,9 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-49" value="TPA 全质构剖面分析" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="77" y="850" width="163" height="20" as="geometry" />
         </mxCell>
+        <mxCell id="w_XsOyifDjerKVQ64TVq-128" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="w_XsOyifDjerKVQ64TVq-51" target="w_XsOyifDjerKVQ64TVq-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-51" value="游离氨基酸定性定量" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="334" y="766" width="160" height="20" as="geometry" />
         </mxCell>
