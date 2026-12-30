@@ -145,7 +145,7 @@
         <mxCell id="w_XsOyifDjerKVQ64TVq-66" value="多元统计与差异代谢物筛选" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331" y="1010" width="160" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="w_XsOyifDjerKVQ64TVq-67" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+        <mxCell id="w_XsOyifDjerKVQ64TVq-67" value="KEGG 代谢通路富集" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
           <mxGeometry x="331" y="1060" width="160" height="30" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-68" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
