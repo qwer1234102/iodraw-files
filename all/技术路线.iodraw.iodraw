@@ -417,10 +417,10 @@
           <mxGeometry x="798" y="456" width="20" height="100" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-160" value="品质风味评价" style="text;whiteSpace=wrap;html=1;fontSize=15;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="797" y="720" width="20" height="110" as="geometry" />
+          <mxGeometry x="797" y="704" width="20" height="110" as="geometry" />
         </mxCell>
         <mxCell id="w_XsOyifDjerKVQ64TVq-161" value="多组学分析" style="text;whiteSpace=wrap;html=1;fontSize=15;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
-          <mxGeometry x="797" y="950" width="20" height="110" as="geometry" />
+          <mxGeometry x="797" y="952" width="20" height="110" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
